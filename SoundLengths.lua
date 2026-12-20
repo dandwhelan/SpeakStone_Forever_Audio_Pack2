@@ -6605,6 +6605,7 @@ SpeakStoneSoundLengths_Pack_SpeakStone_Forever_Audio_Pack2 = {
     ["99004_completion.ogg"] = 15.99,
     ["99004_progress.ogg"] = 2.35,
     ["99008_description.ogg"] = 35.50,
+    ["99010_description.ogg"] = 33.06,
     ["99015_description.ogg"] = 31.83,
     ["99019_description.ogg"] = 33.45,
     ["99020_description.ogg"] = 40.28,
