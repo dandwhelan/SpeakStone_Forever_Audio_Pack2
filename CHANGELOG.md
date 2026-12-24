@@ -1,3 +1,13 @@
+## 6.5.2 (December 2026)
+
+- Kum'isha the Collector has a new voice (9 lines).
+- The Gnomeregan and Thunder Bluff commendation officers now sound like a gnome and a tauren.
+- Three night elf quest lines moved to night elf voices.
+
+Please update SpeakStone Forever and all its voice packs together.
+
+Unofficial; not affiliated with Blizzard Entertainment. The voices are similar to the in-game characters.
+
 ## 6.5.1 (December 2026)
 
 - Two lines re-recorded.
