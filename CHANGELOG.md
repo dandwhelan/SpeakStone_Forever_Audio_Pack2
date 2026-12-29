@@ -1,3 +1,13 @@
+## 7.0.0 (December 2026)
+
+- 18 lines re-recorded.
+- 1 line of a quest that is not in the game removed.
+- The words light up in time with the voice: this pack now says when each word is spoken. Needs SpeakStone Forever 7.0.0 or newer.
+
+Please update SpeakStone Forever and all its voice packs together.
+
+Unofficial; not affiliated with Blizzard Entertainment. The voices are similar to the in-game characters.
+
 ## 6.5.3 (December 2026)
 
 - 30 lines re-recorded so each character keeps the same voice everywhere, including Geologist Larksbane.
