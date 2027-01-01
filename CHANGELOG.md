@@ -1,3 +1,11 @@
+## 7.0.5 (January 2027)
+
+- No new lines in this pack. 8 lines re-recorded: scenes that nobody speaks are now read by the narrator.
+
+Please update SpeakStone Forever and all its voice packs together.
+
+Unofficial; not affiliated with Blizzard Entertainment. The voices are similar to the in-game characters.
+
 ## 7.0.3 (December 2026)
 
 - This pack has its own emerald icon in the add-on list.
